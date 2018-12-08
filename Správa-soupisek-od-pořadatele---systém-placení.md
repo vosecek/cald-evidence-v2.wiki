@@ -21,6 +21,7 @@
 * Do zápasu mohou nastoupit pouze hráči, kteří jsou uvedeni v Soupisce. Opačný postup vede ke kontumaci utkání ve prospěch soupeře.
 * Soupisku může upravovat pouze správce týmu, ne organizátor turnaje
 * Pokud je soupiska již uzamčená (již jste zaplatili, ale nastala výjimečná situace, kdy chcete na soupisku někoho dopsat), požádejte pořadatele turnaje o odemčení pro provedení nutných úprav
+* Neuzamčená soupiska po konci turnaje značí nepodepsání soupisky a má za důsledek diskvalifikaci daného týmu. Digitální uzamčení nahrazuje dosavadní podpis
 * **Zodpovědnost za soupisku označenou jako Uzamčenou náleží na každém týmu, nikoliv pořadateli turnaje**
 
 ## Přehled obrazovek
