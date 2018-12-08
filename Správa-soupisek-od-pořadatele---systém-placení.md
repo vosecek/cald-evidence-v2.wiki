@@ -1,10 +1,16 @@
-# Soupisky na soutěžních turnajích v digitální verzi
+# Soupisky na soutěžních turnajích v digitální verzi - návod na použití
+
+## Přehled pro všechny ##
+* V přehledu turnajů sezony se nově vypisuje pořadatel turnaje (pokud je definovaný)
+* Jmenné soupisky lze rozkliknout - zkontrolovat tak případně soupeře, zda má na soupisce všechny hráče. Pokud na soupisce nejsou uvedení všichni hráči, lze informovat pořadatele turnaje a požádat o kontumaci utkání
+
 ## Pro pořadatele
 * Za pořadatelem přijde tým, který chce zaplatit.
-* V detailu soupisky každého Týmu (i svého) má účet, který patří k pořadatelskému týmu, nové tlačítko na uzamčení/odemčení soupisky
+* V detailu soupisky každého Týmu (i svého) má účet, který patří k pořadatelskému týmu, nově tlačítko na uzamčení/odemčení soupisky
 * Pořadatel si v Evidenci členů otevře soupisku týmu a tlačítkem **Uzamknout soupisku** ukončí možnost editace soupisky od týmu
 * Soupisku je možné opět otevřít, pokud bude nutné na soupisku někoho doplnit
 * Neuzamčená soupiska po konci turnaje značí nepodepsání soupisky a má za důsledek diskvalifikaci daného týmu
+* Soupisky je možné uzamknout ještě den po ukončení turnaje
 
 ### Přehled Uzamčených soupisek
 * V přehledu soupisek turnaje se u Uzamčených soupisek zobrazí ikonka zámečku
