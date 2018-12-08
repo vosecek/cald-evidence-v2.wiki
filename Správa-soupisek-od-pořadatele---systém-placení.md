@@ -23,7 +23,15 @@
 * Pokud je soupiska již uzamčená (již jste zaplatili, ale nastala výjimečná situace, kdy chcete na soupisku někoho dopsat), požádejte pořadatele turnaje o odemčení pro provedení nutných úprav
 * **Zodpovědnost za soupisku označenou jako Uzamčenou náleží na každém týmu, nikoliv pořadateli turnaje**
 
-[[https://github.com/vosecek/cald-evidence-v2/blob/master/manual/roster-open.png|alt=Soupiska připravená k uzamčení pořadatelem turnaje]]
-[[https://github.com/vosecek/cald-evidence-v2/blob/master/manual/roster-locked.png|alt=Soupiska týmu pořadatele připravená k uzamčení pořadatelem turnaje]]
-[[https://github.com/vosecek/cald-evidence-v2/blob/master/manual/roster-open-user-team.png|alt=Uzamčená soupiska kteréhokoliv týmu, nikdo nemůže provádět úpravu hráčů]]
-[[https://github.com/vosecek/cald-evidence-v2/blob/master/manual/tournament-overview.png|alt=Přehled soupisek na turnaji]]
+## Přehled obrazovek
+### Přehled soupisek na turnaji
+![Přehled soupisek na turnaji](https://github.com/vosecek/cald-evidence-v2/blob/master/manual/tournament-overview.png)
+
+### Soupiska připravená k uzamčení pořadatelem turnaje
+![Soupiska připravená k uzamčení pořadatelem turnaje](https://github.com/vosecek/cald-evidence-v2/blob/master/manual/roster-open.png)
+
+### Soupiska týmu pořadatele připravená k uzamčení pořadatelem turnaje
+![Soupiska týmu pořadatele připravená k uzamčení pořadatelem turnaje](https://github.com/vosecek/cald-evidence-v2/blob/master/manual/roster-open-user-team.png)
+
+### Uzamčená soupiska kteréhokoliv týmu, nikdo nemůže provádět úpravu hráčů
+![Uzamčená soupiska kteréhokoliv týmu, nikdo nemůže provádět úpravu hráčů](https://github.com/vosecek/cald-evidence-v2/blob/master/manual/roster-locked.png)
